@@ -1,0 +1,3 @@
+project_id = "bmf-orders"
+[functions.bmf-orders]
+verify_jwt = false
